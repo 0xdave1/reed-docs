@@ -1,0 +1,9 @@
+node_modules/
+.docusaurus/
+.build/
+build/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
