@@ -1,0 +1,28 @@
+:root {
+  --ifm-color-primary: #07543f;
+  --ifm-color-primary-dark: #064b38;
+  --ifm-color-primary-darker: #054330;
+  --ifm-color-primary-darkest: #033426;
+  --ifm-color-primary-light: #0a624a;
+  --ifm-color-primary-lighter: #0d7055;
+  --ifm-color-primary-lightest: #168467;
+  --ifm-background-color: #f7f5ee;
+  --ifm-font-family-base: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ifm-heading-font-weight: 700;
+  --ifm-navbar-background-color: #f7f5ee;
+  --ifm-footer-background-color: #092f25;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #71c7a7;
+  --ifm-background-color: #10231d;
+  --ifm-navbar-background-color: #10231d;
+}
+.navbar { box-shadow: 0 1px 0 rgba(8, 48, 36, .08); }
+.navbar__title { font-weight: 800; letter-spacing: .08em; }
+.markdown h1, .markdown h2 { letter-spacing: -.025em; }
+.theme-doc-sidebar-container { background: var(--ifm-background-color); }
+.hero { padding: 4rem 1.5rem; background: #f7f5ee; color: #123c2e; }
+.hero__title { font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -.055em; }
+.hero__subtitle { max-width: 42rem; margin: 1rem auto 0; color: #52675d; }
+.button--primary { background: #07543f; border-color: #07543f; }
+.button--primary:hover { background: #063f30; border-color: #063f30; }
