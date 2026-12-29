@@ -26,7 +26,7 @@ const config: Config = {
   themeConfig: {
     navbar: {
       title: "REED",
-      logo: { alt: "REED logo", src: "img/reed-mark.svg" },
+      logo: { alt: "REED logo", src: "img/reed-logo-design.svg" },
       items: [
         { type: "docSidebar", sidebarId: "tutorialSidebar", position: "left", label: "Documentation" },
         { href: "https://github.com/0xdave1/reed-docs", label: "GitHub", position: "right" },
